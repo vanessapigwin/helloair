@@ -1,8 +1,9 @@
 ## Quickstart
-- [] Make sure to menton to have uv installed
-- [] [!TIP] markdown not rendered properly
-- [] Typo issues in second code snippet (App page decorator) `return air.H1(...)` instead of `return H1(...)`
-- [] Cheeseform bug, even after adding `form_data` argument
+- [ ] Make sure to menton to have uv installed
+- [ ] [!TIP] markdown not rendered properly
+- [ ] `uv init` should be the in the list of commands to do
+- [ ] Typo issues in second code snippet (App page decorator) `return air.H1(...)` instead of `return H1(...)`
+- [ ] Cheeseform bug, even after adding `form_data` argument
 ```
   File "/home/pigwin/air/helloair/.venv/lib/python3.10/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
     result = await app(  # type: ignore[func-returns-value]
@@ -44,7 +45,7 @@
     cheese = await CheeseForm.validate(form_data=request)
 TypeError: AirForm.validate() missing 1 required positional argument: 'self'
 ```
-- [] Cheeseform bug using Depedency Inejection
+- [ ] Cheeseform bug using Depedency Inejection
 ```
 Traceback (most recent call last):
   File "/usr/lib/python3.10/multiprocessing/process.py", line 314, in _bootstrap
@@ -98,5 +99,5 @@ fastapi.exceptions.FastAPIError: Invalid args for response field! Hint: check th
 ```
 
 ## Tutorial
-- [] Mention the need to create a `templates` folder because newbies will not know that
-- [] Under Jinja example, update import of FastAPI to add Request
+- [ ] Mention the need to create a `templates` folder because newbies will not know that
+- [ ] Under Jinja example, update import of FastAPI to add Request
